@@ -1,0 +1,1416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureMail - Professional Email Privacy Solutions</title>
+    <link rel="icon" href="https://img.icons8.com/?size=32&id=s4DpjivRujxq&format=png" type="image/x-icon">
+    <meta name="description" content="Discover top email aliasing services to protect your privacy. Compare features, pricing, and benefits of leading solutions like Alias Email, SimpleLogin, Proton Mail, StartMail, Addy.io, and AliasVault. Secure your inbox today!">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #3b82f6;
+            --accent: #10b981;
+            --light: #f8fafc;
+            --dark: #1e293b;
+            --gray: #64748b;
+            --light-gray: #e2e8f0;
+            --gradient: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            color: var(--dark);
+            background-color: #f9fafb;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+        
+        .logo i {
+            margin-right: 10px;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav li {
+            margin-left: 30px;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+        }
+        
+        nav a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--primary);
+            transition: width 0.3s;
+        }
+        
+        nav a:hover:after {
+            width: 100%;
+        }
+        
+        nav a:hover {
+            color: var(--primary);
+        }
+        
+        .cta-button {
+            background: var(--gradient);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 4px 6px rgba(37, 99, 235, 0.2);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px rgba(37, 99, 235, 0.3);
+        }
+        
+        /* Mobile menu button: hidden by default (desktop), shown in mobile media query */
+        .mobile-menu-btn {
+            display: none; /* keep hidden on desktop */
+            background: none;
+            border: none;
+            font-size: 1.4rem;
+            color: var(--dark);
+            cursor: pointer;
+            padding: 10px;
+            border-radius: 8px;
+            transition: background-color 0.15s, transform 0.08s;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .mobile-menu-btn:focus {
+            outline: 3px solid rgba(37,99,235,0.2);
+            outline-offset: 3px;
+        }
+
+        .mobile-menu-btn:hover {
+            background-color: rgba(37,99,235,0.06);
+            transform: translateY(-1px);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: var(--gradient);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero:before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100%;
+            height: 200%;
+            background: rgba(255, 255, 255, 0.1);
+            transform: rotate(30deg);
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            animation: fadeInUp 1s ease;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin: 0 auto 30px;
+            animation: fadeInUp 1s ease 0.2s;
+            animation-fill-mode: both;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            animation: fadeInUp 1s ease 0.4s;
+            animation-fill-mode: both;
+        }
+        
+        /* Services Section */
+        .services {
+            padding: 100px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--dark);
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 3px;
+            background: var(--gradient);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .section-title p {
+            color: var(--gray);
+            max-width: 700px;
+            margin: 20px auto 0;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            padding: 30px;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 0;
+            background: var(--gradient);
+            transition: height 0.3s;
+        }
+        
+        .service-card:hover:before {
+            height: 100%;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .service-icon {
+            background: var(--gradient);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            color: white;
+            font-size: 1.5rem;
+        }
+        
+        .service-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+        
+        .service-features {
+            margin: 20px 0;
+            padding-left: 20px;
+        }
+        
+        .service-features li {
+            margin-bottom: 8px;
+            color: var(--gray);
+            display: flex;
+            align-items: center;
+        }
+        
+        .service-features li:before {
+            content: '✓';
+            color: var(--accent);
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        
+        .service-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            transition: all 0.3s;
+        }
+        
+        .service-link i {
+            margin-left: 5px;
+            transition: transform 0.3s;
+        }
+        
+        .service-link:hover {
+            color: var(--primary-dark);
+        }
+        
+        .service-link:hover i {
+            transform: translateX(5px);
+        }
+        
+        /* Pricing Section */
+        .pricing {
+            background-color: var(--light);
+            padding: 100px 0;
+        }
+        
+        .pricing-options {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+        
+        .pricing-toggle {
+            background: white;
+            border-radius: 50px;
+            padding: 5px;
+            display: inline-flex;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .toggle-option {
+            padding: 10px 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .toggle-option.active {
+            background: var(--gradient);
+            color: white;
+        }
+        
+        .pricing-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .pricing-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .pricing-card.popular {
+            border: 2px solid var(--primary);
+            transform: scale(1.05);
+        }
+        
+        .pricing-card.popular:before {
+            content: 'Most Popular';
+            position: absolute;
+            top: 15px;
+            right: -30px;
+            background: var(--primary);
+            color: white;
+            padding: 5px 30px;
+            transform: rotate(45deg);
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .pricing-card.popular:hover {
+            transform: scale(1.05) translateY(-10px);
+        }
+        
+        .price {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 20px 0;
+        }
+        
+        .price span {
+            font-size: 1rem;
+            color: var(--gray);
+        }
+        
+        .pricing-features {
+            list-style: none;
+            margin: 20px 0;
+        }
+        
+        .pricing-features li {
+            padding: 10px 0;
+            border-bottom: 1px solid var(--light-gray);
+        }
+        
+        .pricing-features li:last-child {
+            border-bottom: none;
+        }
+        
+        /* Comparison Section */
+        .comparison {
+            padding: 100px 0;
+        }
+        
+        .table-container {
+            overflow-x: auto;
+            margin-top: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            min-width: 800px;
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: center;
+            border-bottom: 1px solid var(--light-gray);
+        }
+        
+        th {
+            background: var(--gradient);
+            color: white;
+            font-weight: 600;
+            position: sticky;
+            top: 0;
+        }
+        
+        th:first-child {
+            text-align: left;
+            border-radius: 10px 0 0 0;
+        }
+        
+        th:last-child {
+            border-radius: 0 10px 0 0;
+        }
+        
+        tr:last-child td {
+            border-bottom: none;
+        }
+        
+        tr td:first-child {
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f9fafb;
+        }
+        
+        .feature-name {
+            font-weight: 600;
+            color: var(--dark);
+        }
+        
+        .yes {
+            color: var(--accent);
+            font-weight: 600;
+        }
+        
+        .no {
+            color: #ef4444;
+        }
+        
+        /* Testimonials Section */
+        .testimonials {
+            background-color: var(--light);
+            padding: 100px 0;
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .testimonial-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            padding: 30px;
+            position: relative;
+        }
+        
+        .testimonial-card:before {
+            content: '"';
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 3rem;
+            color: var(--light-gray);
+            font-family: serif;
+        }
+        
+        .testimonial-content {
+            margin-bottom: 20px;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--light-gray);
+            margin-right: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-weight: 600;
+        }
+        
+        .author-details h4 {
+            margin-bottom: 5px;
+        }
+        
+        .author-details p {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+        
+        /* FAQ Section */
+        .faq {
+            padding: 100px 0;
+        }
+        
+        .faq-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .faq-item {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+        }
+        
+        .faq-question {
+            padding: 20px;
+            background: var(--light);
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s, padding 0.3s;
+        }
+        
+        .faq-item.active .faq-answer {
+            padding: 20px;
+            max-height: 200px;
+        }
+        
+        .faq-item.active .faq-toggle i {
+            transform: rotate(180deg);
+        }
+        
+        .faq-toggle {
+            transition: transform 0.3s;
+        }
+        
+        /* CTA Section */
+        .cta {
+            background: var(--gradient);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta:before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100%;
+            height: 200%;
+            background: rgba(255, 255, 255, 0.1);
+            transform: rotate(30deg);
+        }
+        
+        .cta-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .cta p {
+            max-width: 700px;
+            margin: 0 auto 30px;
+            font-size: 1.1rem;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        
+        .cta-button-light {
+            background-color: white;
+            color: var(--primary);
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .cta-button-light:hover {
+            background-color: var(--light);
+            transform: translateY(-2px);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 80px 0 30px;
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column h3 {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            color: white;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 2px;
+            background: var(--primary);
+            bottom: 0;
+            left: 0;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-column a {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column a:hover {
+            color: white;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+            transition: background-color 0.3s;
+        }
+        
+        .social-links a:hover {
+            background-color: var(--primary);
+        }
+        
+        .newsletter form {
+            display: flex;
+            margin-top: 20px;
+        }
+        
+        .newsletter input {
+            flex: 1;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px 0 0 5px;
+        }
+        
+        .newsletter button {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 0 15px;
+            border-radius: 0 5px 5px 0;
+            cursor: pointer;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+        
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .faq-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin-top: 20px;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+            
+            nav li {
+                margin: 10px;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .hero-buttons, .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .mobile-menu-btn {
+                display: inline-flex; /* show on mobile */
+                position: absolute;
+                top: 20px;
+                right: 20px;
+            }
+            
+            .nav-menu {
+                display: none;
+                width: 100%;
+                text-align: center;
+            }
+            
+            .nav-menu.active {
+                display: block;
+            }
+            
+            .pricing-card.popular {
+                transform: scale(1);
+            }
+            
+            .pricing-card.popular:hover {
+                transform: translateY(-10px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>SecureMail</span>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation menu" aria-expanded="false" title="Open menu">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#comparison">Comparison</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="#cta" class="cta-button">Get Started</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Advanced Email Privacy Protection</h1>
+            <p>Secure your digital identity with the best email aliasing services that protect you from spam, tracking, and data breaches. Take control of your inbox today.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="cta-button">Explore Solutions</a>
+                <a href="#comparison" class="cta-button-light">Compare Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Top Email Privacy Services</h2>
+                <p>Compare the best email aliasing solutions to find the right one for your privacy needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Alias Email</h3>
+                    <p>10 free aliases, custom domain support, and anonymous email sending.</p>
+                    <ul class="service-features">
+                        <li>Free plan available</li>
+                        <li>TLS encryption</li>
+                        <li>SPF/DKIM security</li>
+                        <li>Anonymous replies</li>
+                    </ul>
+                    <a href="#" class="service-link">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-lock-open"></i>
+                    </div>
+                    <h3>SimpleLogin</h3>
+                    <p>Open-source solution with unlimited aliases on paid plans and PGP encryption.</p>
+                    <ul class="service-features">
+                        <li>Switzerland-based</li>
+                        <li>Tracker removal</li>
+                        <li>Proton Mail integration</li>
+                        <li>Browser extension</li>
+                    </ul>
+                    <a href="#" class="service-link">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <h3>Proton Mail</h3>
+                    <p>End-to-end encrypted email service with "hide-my-email" aliases via Proton Pass.</p>
+                    <ul class="service-features">
+                        <li>Zero-access encryption</li>
+                        <li>Swiss privacy laws</li>
+                        <li>VPN integration</li>
+                        <li>Calendar & Drive</li>
+                    </ul>
+                    <a href="#" class="service-link">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>StartMail</h3>
+                    <p>Unlimited aliases, PGP encryption, and custom domains with European privacy standards.</p>
+                    <ul class="service-features">
+                        <li>Dutch-based</li>
+                        <li>GDPR compliant</li>
+                        <li>7-day free trial</li>
+                        <li>Custom domains</li>
+                    </ul>
+                    <a href="#" class="service-link">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Addy.io</h3>
+                    <p>Free plan with 10 shared aliases and unlimited standard aliases. Audited security.</p>
+                    <ul class="service-features">
+                        <li>Cryptocurrency payments</li>
+                        <li>Automatic PGP encryption</li>
+                        <li>Securitum audited</li>
+                        <li>API access</li>
+                    </ul>
+                    <a href="#" class="service-link">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-vault"></i>
+                    </div>
+                    <h3>AliasVault</h3>
+                    <p>Open-source, self-hostable solution with end-to-end encryption and password manager.</p>
+                    <ul class="service-features">
+                        <li>Zero-knowledge architecture</li>
+                        <li>Receive-only aliases</li>
+                        <li>Built-in email server</li>
+                        <li>Password manager</li>
+                    </ul>
+                    <a href="#" class="service-link">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-title">
+                <h2>Flexible Pricing Plans</h2>
+                <p>Choose the plan that works best for your privacy needs and budget</p>
+            </div>
+            
+            <div class="pricing-options">
+                <div class="pricing-toggle">
+                    <div class="toggle-option active">Monthly</div>
+                    <div class="toggle-option">Yearly (Save 20%)</div>
+                </div>
+            </div>
+            
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <h3>Basic</h3>
+                    <div class="price">$3<span>/month</span></div>
+                    <p>Perfect for individuals</p>
+                    <ul class="pricing-features">
+                        <li>10 Email Aliases</li>
+                        <li>1 Custom Domain</li>
+                        <li>Basic Encryption</li>
+                        <li>5GB Storage</li>
+                        <li>Standard Support</li>
+                    </ul>
+                    <a href="#" class="cta-button">Get Started</a>
+                </div>
+                
+                <div class="pricing-card popular">
+                    <h3>Professional</h3>
+                    <div class="price">$8<span>/month</span></div>
+                    <p>Best for power users</p>
+                    <ul class="pricing-features">
+                        <li>Unlimited Aliases</li>
+                        <li>3 Custom Domains</li>
+                        <li>Advanced Encryption</li>
+                        <li>20GB Storage</li>
+                        <li>Priority Support</li>
+                    </ul>
+                    <a href="#" class="cta-button">Get Started</a>
+                </div>
+                
+                <div class="pricing-card">
+                    <h3>Business</h3>
+                    <div class="price">$15<span>/month</span></div>
+                    <p>For teams and businesses</p>
+                    <ul class="pricing-features">
+                        <li>Unlimited Aliases</li>
+                        <li>10 Custom Domains</li>
+                        <li>Enterprise Encryption</li>
+                        <li>100GB Storage</li>
+                        <li>24/7 Support</li>
+                    </ul>
+                    <a href="#" class="cta-button">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="comparison" id="comparison">
+        <div class="container">
+            <div class="section-title">
+                <h2>Service Comparison</h2>
+                <p>See how the top email privacy services stack up against each other</p>
+            </div>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Alias Email</th>
+                            <th>SimpleLogin</th>
+                            <th>Proton Mail</th>
+                            <th>StartMail</th>
+                            <th>Addy.io</th>
+                            <th>AliasVault</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="feature-name">Free Plan</td>
+                            <td class="yes">Yes (10 aliases)</td>
+                            <td class="yes">Yes (10 shared)</td>
+                            <td class="yes">Yes (Basic)</td>
+                            <td class="no">Trial only</td>
+                            <td class="yes">Yes (10 shared)</td>
+                            <td class="yes">Yes</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Custom Domains</td>
+                            <td class="yes">Paid</td>
+                            <td class="yes">Paid</td>
+                            <td class="yes">Paid</td>
+                            <td class="yes">Yes</td>
+                            <td class="yes">Paid</td>
+                            <td class="yes">Yes</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">PGP Encryption</td>
+                            <td class="no">No</td>
+                            <td class="yes">Paid</td>
+                            <td class="yes">Yes</td>
+                            <td class="yes">Yes</td>
+                            <td class="yes">Free</td>
+                            <td class="yes">Yes</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Open Source</td>
+                            <td class="no">No</td>
+                            <td class="yes">Yes</td>
+                            <td class="yes">Yes</td>
+                            <td class="no">No</td>
+                            <td class="no">No</td>
+                            <td class="yes">Yes</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Self-Hosting</td>
+                            <td class="no">No</td>
+                            <td class="yes">Yes</td>
+                            <td class="no">No</td>
+                            <td class="no">No</td>
+                            <td class="no">No</td>
+                            <td class="yes">Yes</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Browser Extension</td>
+                            <td class="no">No</td>
+                            <td class="yes">Yes</td>
+                            <td class="yes">Yes</td>
+                            <td class="no">No</td>
+                            <td class="yes">Yes</td>
+                            <td class="no">No</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Mobile App</td>
+                            <td class="yes">Yes</td>
+                            <td class="yes">Yes</td>
+                            <td class="yes">Yes</td>
+                            <td class="yes">Yes</td>
+                            <td class="no">No</td>
+                            <td class="yes">Yes</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Users Say</h2>
+                <p>Hear from people who have taken control of their email privacy</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"I've been using SimpleLogin for over a year now and it's completely changed how I manage my online presence. No more spam emails and I can easily identify which services are selling my data."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MK</div>
+                        <div class="author-details">
+                            <h4>Michael Kim</h4>
+                            <p>Software Developer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Proton Mail's aliasing feature through Proton Pass has been a game-changer for my business. I can create unique emails for each client and maintain professionalism while protecting my primary inbox."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SR</div>
+                        <div class="author-details">
+                            <h4>Sarah Rodriguez</h4>
+                            <p>Marketing Consultant</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"After my email was involved in a data breach, I started using Addy.io and it's given me peace of mind. I love that I can quickly disable aliases that are being spammed without affecting my main email."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">TJ</div>
+                        <div class="author-details">
+                            <h4>Thomas Johnson</h4>
+                            <p>Freelance Writer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Find answers to common questions about email aliasing and privacy</p>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What is email aliasing and how does it work?</span>
+                        <div class="faq-toggle"><i class="fas fa-chevron-down"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Email aliasing creates alternate email addresses that forward to your main inbox. When you sign up for services online, you use an alias instead of your real email. If the alias starts receiving spam, you can simply disable it without affecting your primary email address.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Is email aliasing completely secure?</span>
+                        <div class="faq-toggle"><i class="fas fa-chevron-down"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>While email aliasing significantly enhances your privacy, no solution is 100% secure. Reputable aliasing services use encryption and follow privacy best practices, but you should always research a provider's security measures and privacy policy before using their service.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can I reply to emails sent to my aliases?</span>
+                        <div class="faq-toggle"><i class="fas fa-chevron-down"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Most email aliasing services allow you to reply to emails sent to your aliases. The response will appear to come from the alias address rather than your real email, maintaining your privacy. Some services offer this feature for free, while others require a paid plan.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What happens if my aliasing service shuts down?</span>
+                        <div class="faq-toggle"><i class="fas fa-chevron-down"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>If you use a custom domain with your aliasing service, you can transfer it to another provider if needed. For aliases using the service's domain, you would need to update your email address with any services using those aliases. This is why many users prefer using custom domains with their aliasing service.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="cta">
+        <div class="container cta-content">
+            <h2>Take Control of Your Email Privacy Today</h2>
+            <p>Choose from the best email aliasing services to protect your digital identity and keep your inbox secure from threats. Start with a free plan or try a premium service with advanced features.</p>
+            <div class="cta-buttons">
+                <a href="#" class="cta-button">Get Started</a>
+                <a href="#comparison" class="cta-button-light">Compare All Plans</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>SecureMail</h3>
+                    <p>Your guide to email privacy and security solutions. We help you find the best tools to protect your digital identity.</p>
+                    <div class="social-links">
+                        <a href="https://www.x.com/@jh6463"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.facebook.com/jahidads1"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/jahidads"><i class="fab fa-instagram"></i></a>
+                        <a href="https://bd.linkedin.com/in/jahidads"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="https://jahidads.github.io/gmailtricks.bd/">Alias Email</a></li>
+                        <li><a href="https://jahidads.github.io/gmailtricks.bd/">Dots Email</a></li>
+                        <li><a href="https://jahidads.github.io/WorkHub/">Proton Mail</a></li>
+                        <li><a href="https://jahidads.github.io/WorkHub/">StartMail</a></li>
+                        <li><a href="https://jahidads.github.io/WorkHub/">Addy.io</a></li>
+                        <li><a href="https://jahidads.github.io/WorkHub/">AliasVault</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="https://jahidads.github.io/Blog/">Blog</a></li>
+                        <li><a href="https://jahidads.github.io/CyberShield/">Privacy Guides</a></li>
+                        <li><a href="https://jahidads.github.io/Webinars/">Webinars</a></li>
+                        <li><a href="https://jahidads.github.io/DevTools/">Tools</a></li>
+                        <li><a href="https://jahidads.github.io/WorkHub/">API Documentation</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><a href="mailto:jahidads@yahoo.com">jahidads@yahoo.com</a></li>
+                        <li><a href="https://wa.me/8801308839759">Support Center</a></li>
+                        <li><a href="https://jahidads.github.io/Portfolio/">Portfolio Website</a></li>
+                    </ul>
+                    
+                    <div class="newsletter">
+                        <h3>Newsletter</h3>
+                        <p>Subscribe for privacy tips and updates</p>
+                        <form id="newsletterForm">
+                            <input type="email" placeholder="Your email address" required>
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                            <div id="newsletterPopup" style="display:none;position:fixed;bottom:60px;right:60px;background:white;color:#2563eb;padding:18px 32px;border-radius:8px;box-shadow:0 4px 16px rgba(37,99,235,0.15);font-weight:500;z-index:9999;">
+                                <i class="fas fa-check-circle" style="margin-right:10px;color:#10b981;"></i>
+                                 Thank you for joining our newsletter.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 SecureMail.Design by Jahid Hasan. This site provides information for educational purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle with accessibility improvements
+        (function() {
+            const mobileBtn = document.getElementById('mobileMenuBtn');
+            const navMenu = document.getElementById('navMenu');
+            const icon = mobileBtn.querySelector('i');
+
+            function openMenu() {
+                navMenu.classList.add('active');
+                mobileBtn.setAttribute('aria-expanded', 'true');
+                mobileBtn.setAttribute('title', 'Close menu');
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            }
+
+            function closeMenu() {
+                navMenu.classList.remove('active');
+                mobileBtn.setAttribute('aria-expanded', 'false');
+                mobileBtn.setAttribute('title', 'Open menu');
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+
+            function toggleMenu() {
+                if (navMenu.classList.contains('active')) {
+                    closeMenu();
+                } else {
+                    openMenu();
+                }
+            }
+
+            mobileBtn.addEventListener('click', toggleMenu);
+
+            // Keyboard support: toggle on Enter or Space
+            mobileBtn.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    toggleMenu();
+                }
+            });
+
+            // Close menu when a navigation link is clicked (mobile)
+            navMenu.querySelectorAll('a').forEach(a => {
+                a.addEventListener('click', () => {
+                    if (window.getComputedStyle(mobileBtn).display !== 'none') {
+                        closeMenu();
+                    }
+                });
+            });
+        })();
+        
+        // FAQ accordion functionality
+        const faqItems = document.querySelectorAll('.faq-item');
+        
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            
+            question.addEventListener('click', () => {
+                // Close all other items
+                faqItems.forEach(otherItem => {
+                    if (otherItem !== item) {
+                        otherItem.classList.remove('active');
+                    }
+                });
+                
+                // Toggle current item
+                item.classList.toggle('active');
+            });
+        });
+        
+        // Simple animation on scroll
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animation = 'fadeInUp 1s ease forwards';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+        
+        // Observe elements for animation
+        document.querySelectorAll('.service-card, .pricing-card, .testimonial-card').forEach(el => {
+            el.style.opacity = '0';
+            observer.observe(el);
+        });
+        // Newsletter popup functionality
+        document.getElementById('newsletterForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            var popup = document.getElementById('newsletterPopup');
+            popup.style.display = 'block';
+            setTimeout(function() {
+                popup.style.display = 'none';
+            }, 3500);
+            this.reset();
+        });
+    </script>
+</body>
+</html>
